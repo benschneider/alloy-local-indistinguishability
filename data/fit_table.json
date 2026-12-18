@@ -1,0 +1,58 @@
+{
+  "source_sha256": "4a262d0f70a0397dd2cc412ca721216c4c27ce708a1d57b85927e3a869c5d828",
+  "units": "meV/atom",
+  "models": {
+    "frozen_baseline": {
+      "weights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gaps": [
+        0.0,
+        0.0
+      ],
+      "max_fit_error": 1.271875,
+      "other_pairs_mae": 2.132002301436661
+    },
+    "counts": {
+      "weights": [
+        1.02475,
+        0.0,
+        0.0
+      ],
+      "gaps": [
+        -0.2561875,
+        -0.2561875
+      ],
+      "max_fit_error": 1.0156875,
+      "other_pairs_mae": 2.2050364353278575
+    },
+    "counts_and_four_sites": {
+      "weights": [
+        -3.038,
+        97.506,
+        0.0
+      ],
+      "gaps": [
+        0.7595,
+        -1.271875
+      ],
+      "max_fit_error": 0.0,
+      "other_pairs_mae": 2.5174421303791252
+    },
+    "counts_and_third_shell": {
+      "weights": [
+        -3.038,
+        0.0,
+        2.031375
+      ],
+      "gaps": [
+        0.7595,
+        -1.271875
+      ],
+      "max_fit_error": 0.0,
+      "other_pairs_mae": 2.1996105420444088
+    }
+  }
+}

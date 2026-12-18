@@ -1,0 +1,42 @@
+{
+  "units": "meV/atom",
+  "size_counts": [
+    2,
+    2,
+    6,
+    19,
+    28,
+    80,
+    104
+  ],
+  "max_baseline_coefficient_difference_eV": 1.0771162415609102e-14,
+  "fits": {
+    "frozen_objective": {
+      "ridge": "1/10000",
+      "mae": 2.704433106,
+      "rmse": 3.250928117,
+      "centered_mae": 1.221934225,
+      "centered_rmse": 1.744708283,
+      "C16_minus_B": 0.505581277,
+      "D_minus_B": 0.436141112
+    },
+    "size_balanced": {
+      "ridge": "1/10000",
+      "mae": 2.229940406,
+      "rmse": 3.11871647,
+      "centered_mae": 1.244832482,
+      "centered_rmse": 1.806111074,
+      "C16_minus_B": -0.126825955,
+      "D_minus_B": 0.126313976
+    },
+    "ridge_006": {
+      "ridge": "3/500",
+      "mae": 2.558481833,
+      "rmse": 3.165174576,
+      "centered_mae": 1.335327959,
+      "centered_rmse": 1.92217224,
+      "C16_minus_B": -0.060428664,
+      "D_minus_B": -0.33724964
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "cutoffs_eV": {
+    "4": "1/10000",
+    "5": "1/40000"
+  },
+  "retained_words": [
+    269,
+    108
+  ],
+  "cube": 1980,
+  "stars": [
+    8424,
+    264,
+    192
+  ],
+  "placements_by_radius": {
+    "4": [
+      32,
+      224,
+      736,
+      1728,
+      3360
+    ],
+    "5": [
+      8,
+      56,
+      184,
+      432,
+      840
+    ]
+  },
+  "guaranteed_oscillation_meV_strictly_below": "1/33600"
+}

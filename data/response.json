@@ -1,0 +1,538 @@
+{
+  "variants": {
+    "A": {
+      "native_axial_periods": [
+        4,
+        8,
+        8
+      ],
+      "axes": 3,
+      "point_group_order": 16
+    },
+    "B": {
+      "native_axial_periods": [
+        4,
+        8,
+        4
+      ],
+      "axes": 3,
+      "point_group_order": 16
+    }
+  },
+  "local_laws": {
+    "cubic_maximal_sets_by_size": {
+      "22": 32,
+      "23": 32
+    },
+    "nearest_anchored": 45,
+    "oriented_by_size": {
+      "1": 1,
+      "2": 18,
+      "3": 60,
+      "4": 68,
+      "5": 30,
+      "6": 6
+    },
+    "word_identities": 8958
+  },
+  "correlations": {
+    "A": {
+      "pair": [
+        [
+          "1/2",
+          "3/8",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "1/2",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "3/8",
+          "1/2"
+        ]
+      ],
+      "triangle": [
+        [
+          "1/4",
+          "7/16",
+          "7/16"
+        ],
+        [
+          "7/16",
+          "1/4",
+          "7/16"
+        ],
+        [
+          "7/16",
+          "7/16",
+          "1/4"
+        ]
+      ],
+      "single_triangle": [
+        "1/4",
+        "1/2",
+        "3/8"
+      ],
+      "p8": "2/3"
+    },
+    "B": {
+      "pair": [
+        [
+          "1/4",
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "1/4"
+        ]
+      ],
+      "triangle": [
+        [
+          "3/8",
+          "3/8",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "3/8",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "3/8",
+          "3/8"
+        ]
+      ],
+      "single_triangle": [
+        "3/8",
+        "3/8",
+        "3/8"
+      ],
+      "p8": "3/4"
+    }
+  },
+  "response_space": {
+    "columns": [
+      "identity",
+      "pair_traceless",
+      "triangle_traceless",
+      "shell8_centered"
+    ],
+    "rows": [
+      "mean_A",
+      "mean_B",
+      "anisotropy_A",
+      "anisotropy_B"
+    ],
+    "matrix": [
+      [
+        "1",
+        "0",
+        "0",
+        "-1/12"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/8",
+        "-3/16",
+        "0"
+      ],
+      [
+        "0",
+        "-1/4",
+        "0",
+        "0"
+      ]
+    ],
+    "dimension_by_squared_diameter": {
+      "0": 1,
+      "4": 2,
+      "6": 3,
+      "16": 4
+    }
+  },
+  "diffraction": [
+    {
+      "n": 5,
+      "Q_inv_angstrom": 0.9157699501330441,
+      "A": {
+        "nonzero": 0,
+        "coefficients": [
+          0,
+          0
+        ]
+      },
+      "B": {
+        "nonzero": 8,
+        "coefficients": [
+          48,
+          -32
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "Q_inv_angstrom": 1.1583675420636943,
+      "A": {
+        "nonzero": 4,
+        "coefficients": [
+          16,
+          0
+        ]
+      },
+      "B": {
+        "nonzero": 0,
+        "coefficients": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "Q_inv_angstrom": 1.4187047063289904,
+      "A": {
+        "nonzero": 0,
+        "coefficients": [
+          0,
+          0
+        ]
+      },
+      "B": {
+        "nonzero": 8,
+        "coefficients": [
+          32,
+          0
+        ]
+      }
+    },
+    {
+      "n": 13,
+      "Q_inv_angstrom": 1.476634675223822,
+      "A": {
+        "nonzero": 0,
+        "coefficients": [
+          0,
+          0
+        ]
+      },
+      "B": {
+        "nonzero": 8,
+        "coefficients": [
+          48,
+          32
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "Q_inv_angstrom": 1.532376221554843,
+      "A": {
+        "nonzero": 16,
+        "coefficients": [
+          128,
+          0
+        ]
+      },
+      "B": {
+        "nonzero": 0,
+        "coefficients": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "Q_inv_angstrom": 1.638179088199263,
+      "A": {
+        "nonzero": 6,
+        "coefficients": [
+          216,
+          0
+        ]
+      },
+      "B": {
+        "nonzero": 6,
+        "coefficients": [
+          216,
+          0
+        ]
+      }
+    }
+  ],
+  "electronic": {
+    "h8": {
+      "gap_meV": -0.3408784414678125,
+      "free_gap_meV": -0.3332167425278125,
+      "pair_C16_meV": -0.5170540475750706,
+      "pair_D_meV": -0.5864942125349633,
+      "penalty_C16_meV": 0.505581276828367,
+      "penalty_D_meV": 0.4361411118684743
+    },
+    "g8": {
+      "gap_meV": -0.2630258655178125,
+      "free_gap_meV": -0.2677733532340625,
+      "pair_C16_meV": -0.2834963197250705,
+      "pair_D_meV": -0.3529364846849632,
+      "penalty_C16_meV": 0.505581276828367,
+      "penalty_D_meV": 0.4361411118684743
+    },
+    "h12": {
+      "gap_meV": -0.380108635980625,
+      "free_gap_meV": -0.3711262724421875,
+      "pair_C16_meV": -0.634744631113508,
+      "pair_D_meV": -0.7041847960734007,
+      "penalty_C16_meV": 0.505581276828367,
+      "penalty_D_meV": 0.4361411118684743
+    },
+    "g12": {
+      "gap_meV": -0.3433414737075,
+      "free_gap_meV": -0.339053525321875,
+      "pair_C16_meV": -0.524443144294133,
+      "pair_D_meV": -0.5938833092540257,
+      "penalty_C16_meV": 0.505581276828367,
+      "penalty_D_meV": 0.4361411118684743
+    },
+    "wh12": {
+      "gap_meV": -0.371614076545,
+      "free_gap_meV": -0.3644549302540625,
+      "pair_C16_meV": -0.6092609528066331,
+      "pair_D_meV": -0.6787011177665258,
+      "penalty_C16_meV": 0.505581276828367,
+      "penalty_D_meV": 0.4361411118684743
+    },
+    "ch12": {
+      "gap_meV": -0.25345162897125,
+      "free_gap_meV": -0.2445381649996875,
+      "pair_C16_meV": -0.254773610085383,
+      "pair_D_meV": -0.3242137750452757,
+      "penalty_C16_meV": 0.505581276828367,
+      "penalty_D_meV": 0.4361411118684743
+    }
+  },
+  "scale": {
+    "volume_ang3": 14.1057272009765,
+    "meV_per_atom_per_T2_per_unit_chi": 0.03503041054582044,
+    "chi_A_minus_B_times_rms_T2_to_cancel": 10.850818761699514,
+    "illustrations": [
+      {
+        "rms_T": 1,
+        "abs_shift_meV_at_abs_contrast_1e-5": 3.5030410545820445e-07,
+        "required_chi_A_minus_B": 10.850818761699514
+      },
+      {
+        "rms_T": 10,
+        "abs_shift_meV_at_abs_contrast_1e-5": 3.5030410545820445e-05,
+        "required_chi_A_minus_B": 0.10850818761699514
+      },
+      {
+        "rms_T": 45,
+        "abs_shift_meV_at_abs_contrast_1e-5": 0.000709365813552864,
+        "required_chi_A_minus_B": 0.005358429018123218
+      }
+    ]
+  },
+  "illustrative_model": {
+    "lambda_meV": "3/500000",
+    "oscillation_bound_meV": "1/37500",
+    "scan": [
+      {
+        "x_power": "0",
+        "delta_meV": "1/4000000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "1/24",
+        "delta_meV": "7/32000000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "1/12",
+        "delta_meV": "3/16000000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "1/8",
+        "delta_meV": "1/6400000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "1/6",
+        "delta_meV": "1/8000000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "5/24",
+        "delta_meV": "3/32000000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "1/4",
+        "delta_meV": "1/16000000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "7/24",
+        "delta_meV": "1/32000000",
+        "minimizers": [
+          "Ax"
+        ]
+      },
+      {
+        "x_power": "1/3",
+        "delta_meV": "0",
+        "minimizers": [
+          "Ax",
+          "Ay",
+          "Az",
+          "Bx",
+          "By",
+          "Bz"
+        ]
+      },
+      {
+        "x_power": "3/8",
+        "delta_meV": "-1/32000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "5/12",
+        "delta_meV": "-1/16000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "11/24",
+        "delta_meV": "-3/32000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "1/2",
+        "delta_meV": "-1/8000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "13/24",
+        "delta_meV": "-1/6400000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "7/12",
+        "delta_meV": "-3/16000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "5/8",
+        "delta_meV": "-7/32000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "2/3",
+        "delta_meV": "-1/4000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "17/24",
+        "delta_meV": "-9/32000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "3/4",
+        "delta_meV": "-1/3200000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "19/24",
+        "delta_meV": "-11/32000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "5/6",
+        "delta_meV": "-3/8000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "7/8",
+        "delta_meV": "-13/32000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "11/12",
+        "delta_meV": "-7/16000000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "23/24",
+        "delta_meV": "-3/6400000",
+        "minimizers": [
+          "Bx"
+        ]
+      },
+      {
+        "x_power": "1",
+        "delta_meV": "-1/2000000",
+        "minimizers": [
+          "Bx"
+        ]
+      }
+    ]
+  }
+}

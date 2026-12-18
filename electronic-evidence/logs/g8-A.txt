@@ -1,0 +1,350 @@
+  __  _  _
+ | _ |_)|_||  |
+ |__||  | ||/\| - 26.11.0
+
+User: [removed]
+Date: [removed]
+Arch:   arm64
+Pid: [removed]
+CWD: [removed]
+units:  Angstrom and eV
+cores:  1
+OpenMP: False
+
+Versions:
+  Python: 3.13.2
+  ASE:    3.30.0
+  Numpy:  2.3.5
+  Scipy:  1.15.2
+  Libxc:  2.x.y
+
+Paths and build identifiers removed
+
+OMP_NUM_THREADS: 1
+
+
+Environment variables:
+  GPAW_CPUPY:          False
+  GPAW_DEBUG:          False
+  GPAW_MPI_BACKEND:    serial
+  GPAW_MPI_OPTIONS:    None
+  GPAW_NO_C_EXTENSION: False
+  GPAW_NO_GPU_MPI:     False
+  GPAW_TRACE:          False
+  GPAW_USE_GPUS:       False
+
+Input parameters:
+  mode=PW(ecut=400.0),
+  charge=0.0,
+  convergence={'energy': 2e-06, 'density': 1e-05, 'eigenstates': 4e-08, 'bands': 'occupied'},
+  eigensolver=PPCG(niter=2, min_niter=1, max_buffer_mem=209715200, blocksize=None, rr_modulo=5, include_cg=True, promote_inner_dtype=False, tolerances=None),
+  kpts=KPoints(kpts=array([[-0.5  , -0.5  ,  0.   ],
+         [-0.5  ,  0.   ,  0.   ],
+         [-0.375, -0.125, -0.25 ],
+         [-0.375,  0.375, -0.25 ],
+         [-0.25 , -0.25 , -0.5  ],
+         [-0.25 ,  0.25 , -0.5  ],
+         [-0.125, -0.375,  0.25 ],
+         [-0.125,  0.125,  0.25 ],
+         [ 0.   , -0.5  ,  0.   ],
+         [ 0.   ,  0.   ,  0.   ],
+         [ 0.125, -0.125, -0.25 ],
+         [ 0.125,  0.375, -0.25 ],
+         [ 0.25 , -0.25 , -0.5  ],
+         [ 0.25 ,  0.25 , -0.5  ],
+         [ 0.375, -0.375,  0.25 ],
+         [ 0.375,  0.125,  0.25 ]])),
+  maxiter=120,
+  nbands=272,
+  occupations=Occupations(name='fermi-dirac', width=0.1),
+  spinpol=False,
+  symmetry=Symmetry(),
+  xc=XC(name='PBE')
+
+Diagonalizing LCAO Hamiltonian
+Converting LCAO to pw mode
+                                                
+                                                
+                                                
+                                                
+               Ag        Ag                     
+                   Cu       Cu                  
+             Ag     CuAg     Cu                 
+       Ag     Ag Cu     Ag                      
+                  Cu     AgCu     Ag            
+                                                
+            Cu     CuCu     Cu                  
+             Ag       Ag     Cu        Ag       
+                 Ag     CuCu     Cu             
+                  Cu       Ag                   
+            Cu       Cu                         
+                                                
+                                                
+                                                
+                                                
+
+Atoms  # Å, Bohr magnetons
+|    | symbol |         x |        y |        z |    initial magnetic moments |
+|----|--------|-----------|----------|----------|-----------------------------|
+|  0 |     Cu |  1.917735 | 0.000000 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  1 |     Ag |  3.835469 | 1.917735 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  2 |     Cu |  5.753204 | 3.835469 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  3 |     Ag |  0.000000 | 5.753204 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  4 |     Ag | -1.917735 | 0.000000 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  5 |     Ag |  0.000000 | 1.917735 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  6 |     Cu |  1.917735 | 3.835469 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  7 |     Ag |  3.835469 | 5.753204 | 5.753204 | ( 0.0000,  0.0000,  0.0000) |
+|  8 |     Cu |  0.000000 | 0.000000 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+|  9 |     Cu |  1.917735 | 1.917735 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 10 |     Cu |  3.835469 | 3.835469 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 11 |     Cu |  5.753204 | 5.753204 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 12 |     Cu |  3.835469 | 0.000000 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 13 |     Ag |  5.753204 | 1.917735 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 14 |     Cu |  7.670938 | 3.835469 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 15 |     Ag |  9.588673 | 5.753204 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 16 |     Ag |  1.917735 | 0.000000 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 17 |     Ag |  3.835469 | 1.917735 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 18 |     Cu |  5.753204 | 3.835469 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 19 |     Ag |  7.670938 | 5.753204 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 20 |     Cu |  5.753204 | 0.000000 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 21 |     Ag |  0.000000 | 1.917735 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 22 |     Cu |  1.917735 | 3.835469 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 23 |     Ag |  3.835469 | 5.753204 | 1.917735 | ( 0.0000,  0.0000,  0.0000) |
+| 24 |     Cu |  3.835469 | 0.000000 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+| 25 |     Cu |  5.753204 | 1.917735 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+| 26 |     Ag |  0.000000 | 3.835469 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+| 27 |     Cu |  1.917735 | 5.753204 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+| 28 |     Cu |  0.000000 | 0.000000 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+| 29 |     Cu |  1.917735 | 1.917735 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+| 30 |     Ag |  3.835469 | 3.835469 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+| 31 |     Cu |  5.753204 | 5.753204 | 3.835469 | ( 0.0000,  0.0000,  0.0000) |
+
+
+Unit cell  # Å
+| periodic |         x |        y |        z |  lengths |     angles |
+|----------|-----------|----------|----------|----------|------------|
+|      yes |  3.835469 | 7.670938 | 0.000000 | 8.576370 | 116.565051 |
+|      yes | -3.835469 | 0.000000 | 7.670938 | 8.576370 |  63.434949 |
+|      yes |  7.670938 | 0.000000 | 0.000000 | 7.670938 | 101.536959 |
+
+
+Number of symmetries: 8
+Symmetry operations  # r_c * U_cc + t_c -> r_c
+|   | kind |            matrix            |
+|---|------|------------------------------|
+| 0 |  E   |  1, 0, 0,  0, 1, 0,  0, 0, 1 |
+| 1 |  σ   |  1, 0, 0,  0,-1,-1,  0, 0, 1 |
+| 2 |  C2  |  0, 1, 0,  1, 0, 0,  0, 0,-1 |
+| 3 |  S4  |  0, 1, 0, -1, 0, 1,  0, 0,-1 |
+| 4 |  S4  |  0,-1,-1,  1, 0, 0,  0, 0,-1 |
+| 5 |  C2  |  0,-1,-1, -1, 0, 1,  0, 0,-1 |
+| 6 |  σ   | -1, 0, 1,  0, 1, 0,  0, 0, 1 |
+| 7 |  C2  | -1, 0, 1,  0,-1,-1,  0, 0, 1 |
+
+BZ-sampling:
+  Number of BZ points: 16
+  Number of IBZ points: 6
+
+K-points  # in reciprocal-cell coordinates
+|   |                                coordinates |     weight |
+|---|--------------------------------------------|------------|
+| 0 | ( -0.50000000,  -0.50000000,   0.00000000) | 0.06250000 |
+| 1 | (  0.00000000,  -0.50000000,   0.00000000) | 0.12500000 |
+| 2 | (  0.00000000,   0.00000000,   0.00000000) | 0.06250000 |
+| 3 | (  0.25000000,  -0.25000000,  -0.50000000) | 0.12500000 |
+| 4 | (  0.25000000,   0.25000000,  -0.50000000) | 0.12500000 |
+| 5 | (  0.37500000,   0.12500000,   0.25000000) | 0.50000000 |
+
+Plane wave coefficients: 8219
+Cutoff: 400.0 eV
+
+Spin-components: 1 (collinear spins)
+Bands:           272
+Projectors:      192
+Spin-degeneracy: 2
+Datatype:        complex128
+
+Memory:
+  Storage: CPU
+  Wave functions: 213_073_920 bytes (213_073_920 per core)
+  Projectors: 41_518_080 bytes (41_518_080 per core)
+
+Parallelization:
+  kpt/spin: 1
+  domain:   1
+  band:     1
+
+Density:
+  Valence electrons: 436.0
+  Components: 1
+  Grid points: [40 40 40]
+  Charge: 0.0  # |e|
+
+Potential:
+  Grid points: [40 40 40]
+
+species:
+  Cu:
+    name:    Copper
+    id:      f1c4d45d90492f1bbfdcb091e8418fdf
+    Z:       29.0
+    valence: 11
+    core:    18
+    charge:  0.0  # [|e|]
+    file:    Cu.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.33  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.06  # [Å]
+      core: 2.43  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   4s |  1.000 |      -4.609 |    1.164 |
+    |   4p |  0.000 |      -0.698 |    1.164 |
+    |   3d | 10.000 |      -5.039 |    1.058 |
+    |    s |        |      22.603 |    1.164 |
+    |    p |        |      26.513 |    1.164 |
+    |    d |        |      22.172 |    1.058 |
+  
+    Using partial waves for Cu as LCAO basis
+
+  Ag:
+    name:    Silver
+    id:      33ddeab48f408598355e2011f1241e14
+    Z:       47.0
+    valence: 17
+    core:    30
+    charge:  0.0  # [|e|]
+    file:    Ag.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.40  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.35  # [Å]
+      core: 2.19  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   5s |  1.000 |      -4.401 |    1.286 |
+    |   4p |  6.000 |     -58.577 |    1.328 |
+    |   5p |  0.000 |      -0.738 |    1.328 |
+    |   4d | 10.000 |      -7.446 |    1.180 |
+    |    s |        |      22.811 |    1.286 |
+    |    d |        |      19.766 |    1.180 |
+  
+    Using partial waves for Ag as LCAO basis
+
+Reference energy: -2834755.702092  # eV
+
+eigensolver:
+  PPCG
+  Converge bands: occupied
+  niter=2
+  
+density mixing:
+  MSR1-Mixer
+  Pratt-step length: 0.05
+  Maximum mixing coefficient: 0.75
+  Old densities: 10
+  SVD Regularization: 0.005
+  Good broyden scale: 1.0
+  Trust region scale: 1.0
+  Backstep threshold: 4.0
+  History deletion threshold: 6.0
+  Fourier metric: weight=20.0, sigma=0.015
+  
+occupation numbers:
+  Fermi-Dirac:
+    width: 0.1000  # eV
+  
+
+poisson solver:
+  ecut: 3200.0  # eV
+
+xc functional:
+  name: PBE with 2 nearest neighbor stencil
+
+Initialization done in: 41.003 s
+
+convergence criteria:
+- Maximum [total energy] change in last 3 cyles: 2e-06 eV / valence electron
+- Maximum integral of absolute [dens]ity residual: 1e-05 electrons / valence electron
+- Maximum integral of absolute [eigenst]ate residual squared: 4e-08 eV^2 / valence electron
+maximum number of iterations: 120
+
+SCF iterations
+|iter     |     time |      energy | eigst |  dens |
+|---------|----------|-------------|-------|-------|
+|iter:   1| 08:35:33 | -116.564565 | +0.12 |       |
+|iter:   2| 08:35:54 | -110.480966 | -1.45 | -1.09 |
+|iter:   3| 08:36:14 |  -99.312025 | -0.97 | -1.16 |
+|iter:   4| 08:36:33 |  -99.086720 | -2.28 | -1.88 |
+|iter:   5| 08:36:55 |  -98.925415 | -2.85 | -2.07 |
+|iter:   6| 08:37:16 |  -98.844103 | -3.53 | -2.23 |
+|iter:   7| 08:37:39 |  -98.823389 | -3.74 | -2.47 |
+|iter:   8| 08:38:02 |  -98.819095 | -4.37 | -3.01 |
+|iter:   9| 08:38:25 |  -98.819407 | -5.05 | -3.45 |
+|iter:  10| 08:38:49 |  -98.819283c| -5.63 | -3.81 |
+|iter:  11| 08:39:13 |  -98.819213c| -6.24 | -4.05 |
+|iter:  12| 08:39:36 |  -98.819253c| -6.67 | -4.34 |
+|iter:  13| 08:40:01 |  -98.819257c| -7.34 | -4.65 |
+|iter:  14| 08:40:26 |  -98.819254c| -7.70c| -5.02c|
+
+Converged in 14 steps
+SCF loop duration: 314.798 s (22.486 s/step)
+Energy contributions relative to reference atoms: (reference = -2834755.702092)
+
+Energy contributions:
+  Kinetic:         -197.529227
+  Coulomb:          137.311519
+  Zero:               7.833210
+  External:           0.000000
+  Xc:               -46.178252
+  Entropy:           -0.513010
+  Spinorbit:          0.000000
+  -----------------------------
+  Free energy:      -99.075759
+  Extrapolated:     -98.819254
+
+dipole moment: (-88.942751, -147.829374, -147.829374)  # |e|*Ang
+
+
+Fermi level: 8.195
+Eigenvalues  # (at kpt = [-0.500, -0.500, 0.000])
+| band index |      eig [eV] | occ [0-2] |
+|------------|---------------|-----------|
+|          0 |       -47.616 |     2.000 |
+|        ... |               |           |
+|        212 |         7.763 |     1.974 |
+|        213 |         7.790 |     1.966 |
+|        214 |         7.790 |     1.966 |
+|        215 |         7.821 |     1.953 |
+|        216 |         7.888 |     1.911 |
+|        217 |         7.894 |     1.906 |
+|        218 |         7.960 |     1.826 |
+|        219 |         7.960 |     1.826 |
+|        220 |         8.387 |     0.255 |
+|        221 |         8.387 |     0.255 |
+|        222 |         8.387 |     0.254 |
+|        223 |         8.391 |     0.247 |
+|        224 |         8.458 |     0.135 |
+|        225 |         8.458 |     0.135 |
+|        226 |         8.585 |     0.040 |
+|        227 |         8.601 |     0.034 |
+|        ... |               |           |
+|        271 |        19.170 |     0.000 |
+
+
+No gap
+No difference between direct/indirect transitions
+
+timing:  # [seconds]
+  Total: 355.854  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Init:   41.003  # ━━━━━━╸
+  SCF:   314.798  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸
+
+Max RSS: 1385.594  # MiB

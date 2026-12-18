@@ -1,0 +1,50 @@
+{
+  "h8-A": {
+    "original_log_sha256": "2f6167b35cfc3c5e40bb29fe97a36bd56f6480a0ba25d51845fefb47910c34f7",
+    "clean_log_sha256": "7f95f116e68106b2757cea341ff4bf27aaa1ec9817c3899fa1bf4d798497c250"
+  },
+  "h8-B": {
+    "original_log_sha256": "b25f3f1248707d258f3d80ad434bc6355be1c3c9ec90ebefe9d67bd5c7b72e3c",
+    "clean_log_sha256": "38324b00ea331a381185ed9a66c570788142cce0021c66ae1e88e16506e1bcab"
+  },
+  "g8-B": {
+    "original_log_sha256": "73f7ce5f8f737f8b3c71c561ad79398485b117b1fc8ce1496fdd764eeea1a1ec",
+    "clean_log_sha256": "289582f02b52d7a169f238a51569c6e9e0e566847d61e08e1a83dbc12d0da52b"
+  },
+  "g8-A": {
+    "original_log_sha256": "7c11d841f3a1b36114bf6a57575c8ccdbc9a6d84d014e9f4860f6e9a6cc61238",
+    "clean_log_sha256": "bb510ccc111956dc6c1ad96daae5a92935efa06ae0ffb4fb5f5f0928ed5e4c92"
+  },
+  "h12-A": {
+    "original_log_sha256": "afd192b5cf90f346b5a47452c310c62e579014183b72c7074ddc2c30d3d5b128",
+    "clean_log_sha256": "a46315e1d5265c0ff37542b4d25a03e0ee8cd8c92b38e9a264cb3316d6bc5bfc"
+  },
+  "h12-B": {
+    "original_log_sha256": "fa894bcc41dffb90f6310c5a5c8507d538ec305839ebd7711d7637cea8845b12",
+    "clean_log_sha256": "9d4225599fe4c58f08456ed95c51b9f5c1cd8ee9e49a97cc8536f2d64649d734"
+  },
+  "g12-B": {
+    "original_log_sha256": "5fd992c48f63a88f73b8dc5c15eb5568fc0f22937f857c2bfda44927c1679b58",
+    "clean_log_sha256": "779894da0aaf3c983a1237ff05a0da0684a13db2aa377cd76192d9118a02ba2e"
+  },
+  "g12-A": {
+    "original_log_sha256": "5c7b3802b77b332da4077815daa50c3e70eaf0598bdfbffa8ae8b3265f8cb5b2",
+    "clean_log_sha256": "fc613fe3bfda1cbf9c6f89d1f58ac8faf25c55369b9dc8f03a0d566a043220c3"
+  },
+  "wh12-A": {
+    "original_log_sha256": "7721119ceb11a74af3c72ed207f1df7ae1a29f85a8ef2d65d489cc60c32e3eb0",
+    "clean_log_sha256": "fb286a4e15dbcecec1a3bd64be3997da4dbd4a3b1e77b1137e90f7701fef9e99"
+  },
+  "wh12-B": {
+    "original_log_sha256": "c0a304a8024287213d1622a4591db4fa3f8c56f80565ad075e990e206f676607",
+    "clean_log_sha256": "9298152ecda36a92b12084e63bd516ae0cb3dce872b605bc482d91af92525fcc"
+  },
+  "ch12-B": {
+    "original_log_sha256": "c89bcc58885ec3b8fd27264802e56121393ae117ff85f7f268daa7311f9885ae",
+    "clean_log_sha256": "0e23b6971e06ef48c10070a69e551e7ee1dbf63f45a9f26a3548a495d495b3d4"
+  },
+  "ch12-A": {
+    "original_log_sha256": "ce5d0184aec7958c96c65fc28210a1b75d76f3441f0817c6876b234b171dc62a",
+    "clean_log_sha256": "e8e98ae792e87bcf3a951379d11e8e333f78dd225cb27884f28dd6ba28033c45"
+  }
+}

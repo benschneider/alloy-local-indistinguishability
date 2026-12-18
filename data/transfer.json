@@ -1,0 +1,748 @@
+{
+  "model_order": [
+    "base",
+    "shell8",
+    "perpendicular"
+  ],
+  "units": "meV/atom except counts and lattice parameter in angstrom",
+  "primary": {
+    "pairs": 13783,
+    "observed_ties": 0,
+    "correct": [
+      12967,
+      12775,
+      12820
+    ],
+    "predicted_ties": [
+      33,
+      12,
+      27
+    ],
+    "pooled_mae": [
+      1.8114781448225665,
+      3.361596459430381,
+      2.3432188852252804
+    ],
+    "equal_composition_mae": [
+      1.8503636078063492,
+      2.8357657385453723,
+      2.168905083617707
+    ],
+    "by_cu": {
+      "1": {
+        "cells": 20,
+        "a_ang": 3.9499999999999997,
+        "pairs": 190,
+        "mae": [
+          1.767765534354527,
+          1.92388964492038,
+          1.7760656391352059
+        ],
+        "regret": [
+          [
+            2.703375000000001,
+            2.703375000000001
+          ],
+          [
+            4.351375000000004,
+            4.351375000000004
+          ],
+          [
+            2.703375000000001,
+            2.703375000000001
+          ]
+        ]
+      },
+      "2": {
+        "cells": 42,
+        "a_ang": 3.8899999999999997,
+        "pairs": 861,
+        "mae": [
+          2.077797416057038,
+          2.8942304594348935,
+          2.360755578176523
+        ],
+        "regret": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "3": {
+        "cells": 86,
+        "a_ang": 3.84,
+        "pairs": 3655,
+        "mae": [
+          1.82113441148995,
+          3.3562509695251976,
+          2.359520400945312
+        ],
+        "regret": [
+          [
+            4.176500000000004,
+            4.176500000000004
+          ],
+          [
+            6.814875000000015,
+            6.814875000000015
+          ],
+          [
+            4.176500000000004,
+            4.176500000000004
+          ]
+        ]
+      },
+      "4": {
+        "cells": 94,
+        "a_ang": 3.78,
+        "pairs": 4371,
+        "mae": [
+          1.6447255759754074,
+          3.5591443750436107,
+          2.3164957397380226
+        ],
+        "regret": [
+          [
+            0.0,
+            1.7898750000000092
+          ],
+          [
+            1.7898750000000092,
+            1.7898750000000092
+          ],
+          [
+            0.0,
+            1.7898750000000092
+          ]
+        ]
+      },
+      "5": {
+        "cells": 86,
+        "a_ang": 3.7199999999999998,
+        "pairs": 3655,
+        "mae": [
+          1.8335491532230577,
+          3.4969587460902947,
+          2.3892030169915994
+        ],
+        "regret": [
+          [
+            0.548374999999993,
+            0.548374999999993
+          ],
+          [
+            0.548374999999993,
+            0.548374999999993
+          ],
+          [
+            0.548374999999993,
+            0.548374999999993
+          ]
+        ]
+      },
+      "6": {
+        "cells": 42,
+        "a_ang": 3.66,
+        "pairs": 861,
+        "mae": [
+          2.3432808057361663,
+          2.9689010925749098,
+          2.5160652904559884
+        ],
+        "regret": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "7": {
+        "cells": 20,
+        "a_ang": 3.5999999999999996,
+        "pairs": 190,
+        "mae": [
+          1.4642923578082976,
+          1.6509848822283208,
+          1.4642299198812987
+        ],
+        "regret": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    }
+  },
+  "four_site_check": {
+    "order": [
+      "AgCu-439",
+      "AgCu-548",
+      "AgCu-443",
+      "AgCu-550"
+    ],
+    "common_cu_fraction": 0.25,
+    "a_ang": 3.89,
+    "third_sites": 45,
+    "paired_word_checks": 360,
+    "p8": [
+      "2/3",
+      "1",
+      "2/3",
+      "1"
+    ],
+    "four_site_motif": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    "four_site_products": [
+      "0",
+      "0",
+      "1/3",
+      "2/3"
+    ],
+    "tabulated_gaps": [
+      0.7595,
+      -1.271875
+    ],
+    "minimax_common_gap_error": 1.0156875
+  },
+  "ties": {
+    "all_model_ties": {
+      "shell8": {
+        "correct": 11,
+        "wrong": 10,
+        "tied": 12
+      },
+      "perpendicular": {
+        "correct": 3,
+        "wrong": 3,
+        "tied": 27
+      }
+    },
+    "short_word_ties": {
+      "shell8": {
+        "correct": 9,
+        "wrong": 9,
+        "tied": 6
+      },
+      "perpendicular": {
+        "correct": 3,
+        "wrong": 3,
+        "tied": 18
+      }
+    },
+    "details": [
+      {
+        "names": [
+          "AgCu-245",
+          "AgCu-524"
+        ],
+        "cu": 1,
+        "short_words_agree": true,
+        "observed": -0.6206249999999969,
+        "shell8": -0.0,
+        "perpendicular": -0.28508147698546876
+      },
+      {
+        "names": [
+          "AgCu-434",
+          "AgCu-545"
+        ],
+        "cu": 1,
+        "short_words_agree": true,
+        "observed": 0.007624999999997328,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-438",
+          "AgCu-547"
+        ],
+        "cu": 1,
+        "short_words_agree": true,
+        "observed": -2.6045000000000016,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-439",
+          "AgCu-548"
+        ],
+        "cu": 2,
+        "short_words_agree": true,
+        "observed": 0.7594999999999885,
+        "shell8": 1.5204345439225002,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-443",
+          "AgCu-550"
+        ],
+        "cu": 2,
+        "short_words_agree": true,
+        "observed": -1.2718750000000085,
+        "shell8": 1.5204345439225002,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-301",
+          "AgCu-528"
+        ],
+        "cu": 3,
+        "short_words_agree": true,
+        "observed": -0.04275000000001228,
+        "shell8": -0.0,
+        "perpendicular": -0.28508147698546876
+      },
+      {
+        "names": [
+          "AgCu-309",
+          "AgCu-529"
+        ],
+        "cu": 3,
+        "short_words_agree": true,
+        "observed": -0.10062499999997954,
+        "shell8": -0.0,
+        "perpendicular": -0.28508147698546876
+      },
+      {
+        "names": [
+          "AgCu-464",
+          "AgCu-560"
+        ],
+        "cu": 3,
+        "short_words_agree": true,
+        "observed": 0.3903749999999775,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-468",
+          "AgCu-556"
+        ],
+        "cu": 3,
+        "short_words_agree": true,
+        "observed": 0.4566250000000309,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-469",
+          "AgCu-557"
+        ],
+        "cu": 3,
+        "short_words_agree": true,
+        "observed": 0.3521249999999867,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-473",
+          "AgCu-559"
+        ],
+        "cu": 3,
+        "short_words_agree": true,
+        "observed": 0.41987499999999045,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-328",
+          "AgCu-352"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": 0.11437500000002387,
+        "shell8": -0.0,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-459",
+          "AgCu-566"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": 0.2138750000000016,
+        "shell8": 3.0408690878450004,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-459",
+          "AgCu-567"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": 0.7321249999999964,
+        "shell8": 3.0408690878450004,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-463",
+          "AgCu-571"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": -1.7898750000000092,
+        "shell8": 3.0408690878450004,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-474",
+          "AgCu-563"
+        ],
+        "cu": 4,
+        "short_words_agree": true,
+        "observed": 0.06825000000003456,
+        "shell8": 1.5204345439225002,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-478",
+          "AgCu-565"
+        ],
+        "cu": 4,
+        "short_words_agree": true,
+        "observed": -0.47800000000000864,
+        "shell8": 1.5204345439225002,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-534",
+          "AgCu-601"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": -1.3017500000000126,
+        "shell8": -0.0,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-534",
+          "AgCu-603"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": -1.3002499999999912,
+        "shell8": -0.0,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-566",
+          "AgCu-567"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": 0.5182499999999948,
+        "shell8": -0.0,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-601",
+          "AgCu-603"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": 0.0015000000000213731,
+        "shell8": -0.0,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-616",
+          "AgCu-617"
+        ],
+        "cu": 4,
+        "short_words_agree": false,
+        "observed": 1.4711249999999865,
+        "shell8": -0.0,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-381",
+          "AgCu-538"
+        ],
+        "cu": 5,
+        "short_words_agree": true,
+        "observed": 0.6171249999999873,
+        "shell8": -0.0,
+        "perpendicular": -0.28508147698546876
+      },
+      {
+        "names": [
+          "AgCu-397",
+          "AgCu-541"
+        ],
+        "cu": 5,
+        "short_words_agree": true,
+        "observed": 0.5662499999999966,
+        "shell8": -0.0,
+        "perpendicular": -0.28508147698546876
+      },
+      {
+        "names": [
+          "AgCu-499",
+          "AgCu-581"
+        ],
+        "cu": 5,
+        "short_words_agree": true,
+        "observed": -0.8084999999999809,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-503",
+          "AgCu-580"
+        ],
+        "cu": 5,
+        "short_words_agree": true,
+        "observed": -0.019499999999993634,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-509",
+          "AgCu-587"
+        ],
+        "cu": 5,
+        "short_words_agree": true,
+        "observed": -0.6831249999999898,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-513",
+          "AgCu-589"
+        ],
+        "cu": 5,
+        "short_words_agree": true,
+        "observed": -0.002375000000000682,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-504",
+          "AgCu-584"
+        ],
+        "cu": 6,
+        "short_words_agree": true,
+        "observed": 0.5791250000000048,
+        "shell8": 1.5204345439225002,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-508",
+          "AgCu-586"
+        ],
+        "cu": 6,
+        "short_words_agree": true,
+        "observed": 0.6138749999999931,
+        "shell8": 1.5204345439225002,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-429",
+          "AgCu-544"
+        ],
+        "cu": 7,
+        "short_words_agree": true,
+        "observed": 1.3801249999999925,
+        "shell8": -0.0,
+        "perpendicular": -0.28508147698546876
+      },
+      {
+        "names": [
+          "AgCu-519",
+          "AgCu-590"
+        ],
+        "cu": 7,
+        "short_words_agree": true,
+        "observed": -0.21837500000000887,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      },
+      {
+        "names": [
+          "AgCu-523",
+          "AgCu-592"
+        ],
+        "cu": 7,
+        "short_words_agree": true,
+        "observed": -0.09200000000001296,
+        "shell8": 0.7602172719612499,
+        "perpendicular": 0.0
+      }
+    ]
+  },
+  "sensitivity": {
+    "h12": {
+      "pooled_mae": [
+        1.8114781448225665,
+        3.361596459430381,
+        2.3432188852252804
+      ],
+      "correct": [
+        12967,
+        12775,
+        12820
+      ],
+      "predicted_ties": [
+        33,
+        12,
+        27
+      ]
+    },
+    "g12": {
+      "pooled_mae": [
+        1.8114781448225665,
+        3.166757781750926,
+        2.273163491520638
+      ],
+      "correct": [
+        12967,
+        12795,
+        12829
+      ],
+      "predicted_ties": [
+        33,
+        12,
+        27
+      ]
+    },
+    "ch12": {
+      "pooled_mae": [
+        1.8114781448225665,
+        2.7132075637665434,
+        2.1125211402879054
+      ],
+      "correct": [
+        12967,
+        12830,
+        12873
+      ],
+      "predicted_ties": [
+        33,
+        12,
+        27
+      ]
+    },
+    "wh12": {
+      "pooled_mae": [
+        1.8114781448225665,
+        3.3162264215044797,
+        2.3268323446958212
+      ],
+      "correct": [
+        12967,
+        12781,
+        12822
+      ],
+      "predicted_ties": [
+        33,
+        12,
+        27
+      ]
+    },
+    "h8": {
+      "pooled_mae": [
+        1.8114781448225665,
+        3.1538935507709325,
+        2.2685482188574064
+      ],
+      "correct": [
+        12967,
+        12796,
+        12829
+      ],
+      "predicted_ties": [
+        33,
+        12,
+        27
+      ]
+    },
+    "g8": {
+      "pooled_mae": [
+        1.8114781448225665,
+        2.7596793994200723,
+        2.128796444216743
+      ],
+      "correct": [
+        12967,
+        12826,
+        12873
+      ],
+      "predicted_ties": [
+        33,
+        12,
+        27
+      ]
+    }
+  }
+}
